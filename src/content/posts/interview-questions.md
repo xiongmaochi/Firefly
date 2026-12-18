@@ -21,4 +21,4 @@ slug: questions
 **2、sse是怎么实现的**  
 **SSE（Server-Sent Events）**是浏览器原生支持的一种「服务器单向推送」机制，直接跑在 HTTP 上。它的本质是一条**不结束的 HTTP 响应**：服务器保持连接打开，不断往响应体里写文本片段，浏览器边收边解析。  
 SSE通过HTTP长连接实现服务器向客户端的单向实时数据推送，浏览器通过EventSource对象解析消息并支持自动重连。
-
+![Alt text](./screenshot/sse.png)
