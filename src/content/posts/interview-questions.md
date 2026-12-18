@@ -5,7 +5,6 @@ description: 一些面试问题的总结
 tags: [面试，总结]
 category: 知识
 draft: false
-pinned: true
 slug: questions
 ---
 **1、做一个可以重试的接口，要考虑哪些东西**  
