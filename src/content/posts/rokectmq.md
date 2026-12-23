@@ -5,7 +5,6 @@ description: rocketmq学习记录
 tags: [Java, 工具]
 category: 记录
 draft: false
-slug: questions
 ---
 **一、rocketmq、rabbitmq、kafka的不同点和相同点**   
 相同点：都是传递消息的，就像是微信一样。   

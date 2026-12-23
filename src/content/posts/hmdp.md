@@ -5,7 +5,6 @@ description: 黑马点评问题记录
 tags: [项目，总结]
 category: 知识
 draft: false
-slug: questions
 ---
 **1、第一轮压测之后马上进行第二次压测显示库存不足**  
 因为你改的是*数据库里的库存*，而秒杀判定读的是*Redis 里的库存*，我是直接在datagrip里改的数据库库存，但没改redis库存。  
